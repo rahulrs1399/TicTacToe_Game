@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.game-container {
+  text-align: center;
+}
+
+.title {
+  color: white;
+  margin-bottom: 24px;
+  font-size: 42px;
+  letter-spacing: 2px;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(10px);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.board {
+  display: grid;
+  gap: 8px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+
+  background: white;
+
+  border-radius: 14px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 40px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.cell:hover {
+  transform: scale(1.05);
+
+  background: #f3f4f6;
+}
+
+.x-cell {
+  color: #3b82f6;
+}
+
+.o-cell {
+  color: #ef4444;
+}
+
+.status {
+  color: white;
+
+  font-size: 22px;
+  font-weight: 600;
+
+  min-height: 30px;
+}
+
+.reset-btn {
+  border: none;
+
+  padding: 12px 28px;
+
+  border-radius: 12px;
+
+  background: #22c55e;
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.reset-btn:hover {
+  background: #16a34a;
+  transform: translateY(-2px);
+}
+
+.reset-btn:active {
+  transform: translateY(0);
+}
+
+.winning-cell {
+  background: #fef08a;
+  animation: pulse 0.8s infinite;
+}
+
+.status {
+  color: #facc15;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
